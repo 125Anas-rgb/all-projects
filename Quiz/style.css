@@ -1,0 +1,131 @@
+.hidden {
+  display: none;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef4ff 0%, #e7dbff 48%, #fdf2ff 100%);
+}
+
+.sec1 {
+  background: linear-gradient(135deg, #8eb5fc 0%, #b28bff 48%, #e552ff 100%);
+  backdrop-filter: blur(18px);
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  width: 300px;
+  border-radius: 50px;
+}
+
+.main {
+  background: linear-gradient(135deg, #8eb5fc 0%, #b28bff 48%, #e552ff 100%);
+  backdrop-filter: blur(18px);
+  margin-top: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  width: 800px;
+  border-radius: 50px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 250px 250px;
+  margin-left: 20px;
+  border-radius: 30px;
+}
+
+h2 {
+  margin-left: 35px;
+  margin-top: -15px;
+}
+
+.options p {
+  border-radius: 30px;
+  margin-right: 10px;
+  padding-left: 65px;
+  background-color: rgb(149, 189, 250);
+}
+
+.main button {
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  position: absolute;
+  bottom: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.resultBtn {
+  white-space: nowrap;
+  background: linear-gradient(135deg, #8ba5ff 0%, #b48cff 100%);
+}
+
+.ball {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  background-color: #4d96c4;
+  border: 10px solid blue;
+  border-radius: 50%;
+  margin: 50px auto;
+  box-shadow: inset 0 0 15px 5px rgb(255, 255, 255);
+}
+
+.result {
+  background: linear-gradient(135deg, #8eb5fc 0%, #b28bff 48%, #e552ff 100%);
+  margin-top: 120px;
+  height: 350px;
+  width: 400px;
+  border-radius: 30px;
+}
+
+.scr {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+.again {
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  position: absolute;
+  left: 46%;
+  background: linear-gradient(135deg, #8ba5ff 0%, #b48cff 100%);
+}
+
+.home {
+  margin-top: 70px;
+  width: 100px;
+  left: 46%;
+  height: 30px;
+  border-radius: 20px;
+  position: absolute;
+  background: linear-gradient(135deg, #8ba5ff 0%, #b48cff 100%);
+}
+
+.start {
+  margin-top: 70px;
+  width: 100px;
+  height: 30px;
+  border-radius: 20px;
+  margin-top: -2px;
+  background: linear-gradient(135deg, #8ba5ff 0%, #b48cff 100%);
+}
+
+.next {
+  background: linear-gradient(135deg, #8ba5ff 0%, #b48cff 100%);
+}

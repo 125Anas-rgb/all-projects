@@ -1,0 +1,55 @@
+body {
+  height: 100vh;
+  margin: 0;
+  background-image: url(bg.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-style: italic;
+  color: rgb(95, 87, 45);
+}
+
+.card {
+  background-image: url(card.png);
+  width: 200px; /* example */
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card:hover {
+  background-blend-mode: color-burn;
+}
+
+.hidden {
+  display: none;
+}
+
+.para {
+  padding-bottom: 30px;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-align: center;
+}
+
+.secret {
+  width: 70px;
+  height: 70px; /* important */
+  font-size: medium;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: auto; /* centers inside parent */
+}
+
+.info {
+  text-align: center;
+  padding-top: 20px;
+}

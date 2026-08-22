@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+  
+    <div class="area">
+      <div class="intro">
+        <h1>Ticket Generator</h1>
+        <h3>Generate Your Boarding Pass Now</h3>
+      </div>
+      <div class="details">
+        <input type="text" placeholder="First Name" class="fn" /><br />
+        <input type="text" placeholder="Last Name" class="ln"/>
+    
+          <h3>Are you above 18?</h3>
+          <div class="row">
+          <input type="checkbox" name="Age" value="Yes" />
+          Yes
+          <input type="checkbox" name="Age" value="No" />
+          No </label>
+          </div>
+        <br />
+        <label for="airlines">Choose Your Airlines</label><br />
+        <select id="airlines" name="airlines">
+          <option value="" selected disabled>Choose Your Airlines</option>
+          <option value="Pakistan International Airlines ">
+            Pakistan International Airlines
+          </option>
+          <option value="Qatar Airways">Qatar Airways</option>
+          <option value="Emirates">Emirates</option>
+          <option value="Fly Dubai">Fly Dubai</option>
+        </select>
+        <br />
+        <select id="cities1" name="cities">
+          <option value="" selected disabled>Choose Your Departure</option>
+          <option value="Multan (MUX)">Multan (MUX)</option>
+          <option value="Lahore (LHE)">Lahore (LHE)</option>
+          <option value="Karachi (KHI)">Karachi (KHI)</option>
+        </select><br>
+        <select id="cities2" name="cities">
+          <option value="" selected disabled>Choose Your Destination</option>
+          <option value="Qatar (HIA)">Qatar (HIA)</option>
+          <option value="Dubai (DIA)">Dubai (DIA)</option>
+          <option value="Jeddah (JDE)">Jeddah (JDE)</option></select
+        >
+        <h4>Select Date</h4>
+        <input type="date" class="date">
+        <br><br>
+        <button type="button" class="generate">Generate</button>
+      </div>
+    </div>
+    <div class="passArea">
+    <div class="passes">
+      <button type="button" class="pass">Passes</button>
+    </div>
+    </div>
+    <div class="boardings hidden"></div>
+    <div class="ticketArea">
+      <div class="ticket hidden">
+        <!-- <div class="headd">
+          <h2 class="an">Pakistan International Airlines</h2>
+        </div> -->
+        <div class="cl">
+          <div class="bd">
+            <div class="bodyy">
+              <h5 class="pn">Passenger Name</h5>
+              <h5 class="dep"></h5>
+              <h5 class="air">🛬</h5>
+              <h5 class="des"></h5>
+              <h5 class="class">Economy Class<br>MUX-DOH</h5>
+            </div>
+            <div class="foott">
+              <h5 class="d"></h5>
+              <h5 class="gate"></h5>
+              <h5 class="time"></h5>
+              <h5 class="code">QR334</h5>
+            </div>
+          </div>
+          <div class="side">
+            <h5 class="qr"></h5>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="save hidden">Save</button>
+    </div>
+    <div class="overlay hidden"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
