@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+  <div class="sc">
+    <div class="fixed text-white text-sm ml-85 mt-15 select-none">
+      <span>Score : </span><span class="score">0</span>
+    </div>
+  </div>
+    <div class="container">
+      <div
+        class="fixed flex-col rounded-xl flex items-center justify-center h-30 w-50 bg-[rgb(101,209,255)]" id="cn"
+      >
+        <div class="mb-3">Score : </span
+        ><span class="scoreC">0</div>
+        <button
+          type="button"
+          class="bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-md p-1 pl-3 pr-3"
+        >
+          Start Game
+        </button>
+      </div>
+    </div>
+    <canvas></canvas>
+    <style>
+      body {
+        background: rgb(101, 209, 255);
+        position: fixed;
+        margin: 0;
+      }
+      canvas {
+        background-image: url(bg.png);
+        border-radius: 30px;
+        margin-top: 45px;
+        margin-left: 330px;
+      }
+    </style>
+    <script src="script.js"></script>
+</body>
+</html>

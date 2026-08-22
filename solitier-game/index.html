@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="sc hidden">
+    <div class="fixed text-white text-sm ml-2 mt-1 select-none">
+      <span>Score : </span><span class="score">0</span>
+    </div>
+    </div>
+    <div class="container">
+      <div
+        class="fixed flex-col rounded-xl flex items-center justify-center h-30 w-50 bg-white" id="cn"
+      >
+        <div class="mb-3">Score : </span
+        ><span class="scoreC">0</div>
+        <button
+          type="button"
+          class="bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-md p-1 pl-3 pr-3"
+        >
+          Start Game
+        </button>
+      </div>
+    </div>
+    <canvas></canvas>
+    <style>
+      body {
+        background: black;
+        position: fixed;
+        margin: 0;
+      }
+    </style>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js"
+      integrity="sha512-oJ8QbaQThQoJZ7oEv+29jfPM6CcP+zUxh3PKJs1vyOhx0UraUrE7PQgeItu3dOuCJyrzWpoYMsVjkkPEBzbUqw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

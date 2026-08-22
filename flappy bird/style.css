@@ -1,0 +1,9 @@
+.hidden {
+  display: none;
+}
+
+.container {
+  position: absolute;
+  top: 45%;
+  left: 57%;
+}
